@@ -53,7 +53,7 @@ function selectFile(file) {
   document.querySelector('#file-detail').textContent = `${(file.size / 1024 / 1024).toFixed(1)} MB · PDF selected`;
   convert.disabled = false;
   clear.hidden = false;
-  report('Ready to convert. Your PDF stays on this device.');
+  report('Ready to convert.');
 }
 
 input.addEventListener('change', () => selectFile(input.files[0]));
@@ -146,7 +146,7 @@ document.querySelector('#converter').addEventListener('submit', async event => {
       page.cleanup();
       progress.value = Math.round(index / pdf.numPages * 85);
     }
-    report('Packaging PowerPoint and setting metadata…');
+    report('Packaging PowerPoint…');
     const data = await addExportMetadata(await pptx.write({ outputType: 'arraybuffer' }));
     outputUrl = URL.createObjectURL(new Blob([data], { type: 'application/vnd.openxmlformats-officedocument.presentationml.presentation' }));
     download.href = outputUrl;

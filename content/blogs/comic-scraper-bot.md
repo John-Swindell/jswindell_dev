@@ -1,6 +1,6 @@
 ---
 title: "The Birthday Bot"
-date: 2026-01-31
+date: 2026-04-21
 image: "/images/projects/discord_bot_image_project.webp"
 description: "A small async Python bot I built to help a friend catch limited comic book releases."
 summary: "A small async Python bot I built to help a friend catch limited comic book releases."

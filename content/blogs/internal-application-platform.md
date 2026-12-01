@@ -1,6 +1,6 @@
 ---
 title: "Making Internal Tools Production Ready"
-date: 2026-08-01
+date: 2026-09-17
 description: "How I am building a simple AWS path for turning useful internal prototypes into applications that other people can actually use."
 summary: "How I am building a simple AWS path for turning useful internal prototypes into applications that other people can actually use."
 tags: ["Platform Engineering", "AWS", "Terraform", "GitHub Actions", "Internal Developer Platforms"]

@@ -1,6 +1,6 @@
 ---
 title: "How I Automated Technical Onboarding"
-date: 2026-02-01
+date: 2026-06-04
 image: "/images/projects/automated-onboarding-base-final.webp"
 description: "How I connected Airtable, DocuSign, Google Workspace, and generated training materials into one onboarding flow."
 summary: "How I connected Airtable, DocuSign, Google Workspace, and generated training materials into one onboarding flow."

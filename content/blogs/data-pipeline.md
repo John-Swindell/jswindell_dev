@@ -1,6 +1,6 @@
 ---
 title: "Building a Crypto Data Pipeline"
-date: 2026-01-30
+date: 2026-03-06
 image: "/images/projects/diagram_simple_transparent.webp"
 description: "A Dockerized GCP pipeline for collecting cleaner historical crypto data without hammering external APIs."
 summary: "A Dockerized GCP pipeline for collecting cleaner historical crypto data without hammering external APIs."

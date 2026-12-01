@@ -101,7 +101,7 @@ params:
     bottomImage:
       enable: false
     button:
-      enable: false
+      enable: true
       name: "Download Resume"
       url: "/Johnathan Swindell Resume.pdf"
       download: true
